@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-color: #050505;
+    --second-bg-color: #111820;
+    --text-color: #ffffff;
+    --main-color: #38bdf8;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    background: #050505;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    border-bottom: 1px solid #18232d;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span,
+.home-content span,
+.heading span {
+    color: var(--main-color);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--main-color);
+}
+
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    color: var(--main-color);
+    cursor: pointer;
+}
+
+section {
+    min-height: 100vh;
+    padding: 110px 8% 60px;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.home-content p,
+.about-content p {
+    color: #c5c5c5;
+    line-height: 1.8;
+    margin: 22px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--main-color);
+    color: #050505;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 15px #38bdf855;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    box-shadow: 0 0 20px var(--main-color);
+}
+
+.home-image img,
+.about-image img {
+    width: 330px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 3px solid var(--main-color);
+    box-shadow: 0 0 25px #38bdf855;
+}
+
+.about {
+    background: var(--second-bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.about-content {
+    max-width: 650px;
+}
+
+.heading {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.about-content .heading {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.about-content h3 {
+    font-size: 23px;
+    color: var(--main-color);
+}
+
+.skills-container,
+.projects-container,
+.certificates-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-box,
+.project-box,
+.certificate-box {
+    background: var(--second-bg-color);
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #263b4b;
+    transition: 0.3s;
+}
+
+.skill-box:hover,
+.project-box:hover,
+.certificate-box:hover {
+    transform: translateY(-7px);
+    border-color: var(--main-color);
+    box-shadow: 0 0 18px #38bdf833;
+}
+
+.skill-box h3,
+.project-box h3,
+.certificate-box h3 {
+    color: var(--main-color);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.skill-box p,
+.project-box p,
+.certificate-box p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+.project-tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 6px 12px;
+    color: var(--main-color);
+    border: 1px solid var(--main-color);
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.certificates {
+    background: var(--second-bg-color);
+}
+
+.certificates-container {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.certificate-box {
+    text-align: center;
+    padding: 18px;
+}
+
+.certificate-box img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #294253;
+    outline: none;
+    border-radius: 10px;
+    background: var(--second-bg-color);
+    color: white;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--main-color);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #aebbc5;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .btn {
+    align-self: center;
+}
+
+.location {
+    color: #cccccc;
+    margin-top: 30px;
+}
+
+.footer {
+    background: #111820;
+    text-align: center;
+    padding: 22px;
+    color: #cccccc;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .header {
+        padding: 18px 5%;
+    }
+
+    .navbar a {
+        margin-left: 12px;
+        font-size: 13px;
+    }
+
+    section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .home-image img,
+    .about-image img {
+        width: 270px;
+        height: 320px;
+    }
+
+    .certificates-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .menu-icon {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #111820;
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        margin: 12px 0;
+        font-size: 16px;
+    }
+
+    .home,
+    .about {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+    .home-content h3 {
+        font-size: 20px;
+    }
+
+    .home-image img,
+    .about-image img {
+        width: 250px;
+        height: 290px;
+    }
+
+    .about-content .heading {
+        text-align: center;
+    }
+
+    .heading {
+        font-size: 32px;
+    }
+
+    .skills-container,
+    .projects-container,
+    .certificates-container {
+        grid-template-columns: 1fr;
+    }
+}
